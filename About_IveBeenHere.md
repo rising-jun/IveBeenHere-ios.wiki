@@ -1,3 +1,7 @@
+중요하게 생각하고 구현한 점.
+네트워크 오류 및 기타 이용불가한 에러 발생 시 ViewModel에서 Error를 binding하여 사용자에게 alert표시.
+`Error처리`
+
 사용 후기
 1. MVVM, Builder패턴
 2. Async, Await
